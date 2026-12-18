@@ -1,0 +1,20 @@
+# Python
+__pycache__/
+*.py[cod]
+
+# Virtual environment
+venv/
+.venv/
+
+# Local environment variables and secrets
+.env
+
+# SQLite database from the initial setup
+db.sqlite3
+
+# Local media files
+media/
+
+# Editor settings
+.vscode/
+.idea/
